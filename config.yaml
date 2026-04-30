@@ -1,0 +1,16 @@
+http:
+  address: ":8080"
+
+database:
+  driver: "sqlite"
+  dsn: "data/otp.db"
+
+imap:
+  host: "imap.example.com"
+  port: 993
+  use_tls: true
+  username: "your-email@example.com"
+  password: "your-imap-password-or-app-password"
+  mailbox: "INBOX"
+  poll_seconds: 15
+  default_target: "your-email@example.com"
